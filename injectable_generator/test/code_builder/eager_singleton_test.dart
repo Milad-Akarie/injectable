@@ -145,7 +145,7 @@ void main() {
       ];
       expect(
         generate(dep, allDeps: allDeps),
-        'gh.singletonAsync<Demo>(() async  => Demo( await gh.getAsync<Storage>()));',
+        'gh.singletonAsync<Demo>(() async => Demo( await gh.getAsync<Storage>()));',
       );
     });
 
@@ -197,7 +197,7 @@ void main() {
       ];
       expect(
         generate(dep, allDeps: allDeps),
-        'gh.singletonAsync<Demo>(() async  => Demo(storage:  await gh.getAsync<Storage>(instanceName: \'storageImpl\')));',
+        'gh.singletonAsync<Demo>(() async => Demo(storage:  await gh.getAsync<Storage>(instanceName: \'storageImpl\')));',
       );
     });
     test("Singleton generator with async & preResolve named dependencies", () {

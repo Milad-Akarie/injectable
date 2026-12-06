@@ -142,7 +142,7 @@ void main() {
       ];
       expect(
         generate(dep, allDeps: allDeps),
-        'gh.factoryParamAsync<Demo, String, dynamic>((url, _, ) async  => Demo( await gh.getAsync<Storage>(), url, ));',
+        'gh.factoryParamAsync<Demo, String, dynamic>((url, _, ) async => Demo( await gh.getAsync<Storage>(), url, ));',
       );
     });
   });

@@ -1,4 +1,8 @@
 # ChangeLog
+## [3.1.4]
+- Chore: update lean_builder to ^1.2.3
+- Chore: update analyzer to 14.7.0 and fix tests for the new `getDisplayString` signature
+
 ## [3.1.3]
 - Chore: update lean_builder to ^1.2.2
 ## [3.1.2]

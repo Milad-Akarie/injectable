@@ -10,7 +10,10 @@ class MockDartType implements DartType {
   MockDartType(this.displayString);
 
   @override
-  String getDisplayString({bool withNullability = true}) => displayString;
+  String getDisplayString({
+    bool withNullability = true,
+    bool includePositionalParameterNames = false,
+  }) => displayString;
 
   // Implement other required methods with defaults
   @override

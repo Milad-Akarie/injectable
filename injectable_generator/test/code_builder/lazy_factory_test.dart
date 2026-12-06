@@ -75,7 +75,7 @@ void main() {
       ];
       expect(
         generate(dep, allDeps: allDeps),
-        'gh.lazySingletonAsync<Demo>(() async  => Demo( await gh.getAsync<Storage>()));',
+        'gh.lazySingletonAsync<Demo>(() async => Demo( await gh.getAsync<Storage>()));',
       );
     });
 
@@ -152,7 +152,7 @@ void main() {
       ];
       expect(
         generate(dep, allDeps: allDeps),
-        'gh.factoryAsync<Demo>(() async  => Demo( await gh.getAsync<Storage>()));',
+        'gh.factoryAsync<Demo>(() async => Demo( await gh.getAsync<Storage>()));',
       );
     });
 
@@ -205,7 +205,7 @@ void main() {
       ];
       expect(
         generate(dep, allDeps: allDeps),
-        "gh.factoryAsync<Demo>(() async  => Demo(storage:  await gh.getAsync<Storage>(instanceName: 'storageImpl')));",
+        "gh.factoryAsync<Demo>(() async => Demo(storage:  await gh.getAsync<Storage>(instanceName: 'storageImpl')));",
       );
     });
 
@@ -339,8 +339,8 @@ void main() {
             ],
           ),
         ),
-        'gh.factoryAsync<Demo>(() { final i = Demo(storage: gh<Storage>(instanceName: \'storageImpl\'));\n'
-        'return  i.init().then((_) => i); } );',
+        'gh.factoryAsync<Demo>(() {final i = Demo(storage: gh<Storage>(instanceName: \'storageImpl\'));\n'
+        'return  i.init().then((_) => i);});',
       );
     },
   );
@@ -517,7 +517,7 @@ void main() {
       ];
       expect(
         generate(dep, allDeps: allDeps),
-        'gh.factoryCachedParamAsync<Demo, String, dynamic>((id, _, ) async  => Demo(id,  await gh.getAsync<Storage>(), ));',
+        'gh.factoryCachedParamAsync<Demo, String, dynamic>((id, _, ) async => Demo(id,  await gh.getAsync<Storage>(), ));',
       );
     });
 
@@ -553,7 +553,7 @@ void main() {
       ];
       expect(
         generate(dep, allDeps: allDeps),
-        'gh.factoryParamAsync<Demo, String, dynamic>((id, _, ) async  => Demo(id,  await gh.getAsync<Storage>(), ));',
+        'gh.factoryParamAsync<Demo, String, dynamic>((id, _, ) async => Demo(id,  await gh.getAsync<Storage>(), ));',
       );
     });
 
