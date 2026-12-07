@@ -1,4 +1,6 @@
 # ChangeLog
+## [3.1.5]
+- Chore: allow `build` 5 (constraint is now ">=4.0.4 <6.0.0"), so the generator can be used with build_runner 2.17.x
 ## [3.1.4]
 - Chore: update lean_builder to ^1.2.3
 - Chore: update analyzer to 14.7.0 and fix tests for the new `getDisplayString` signature
